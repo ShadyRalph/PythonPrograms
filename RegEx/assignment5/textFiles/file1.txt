@@ -1,0 +1,5 @@
+You can def a simple function.
+It will run a small task.
+Use a for loop to repeat.
+The def helps organize code.
+For loops save time.
